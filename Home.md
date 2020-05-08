@@ -21,9 +21,3 @@ https://angular.io/cli
  1.Angular Files
  1.Debugger for Chrome
 
-
-Docker for Windows TLS handshake timeout    
-docker-machine ssh default  
-sudo sed -i "s|EXTRA_ARGS='|EXTRA_ARGS='--registry-mirror=https://ssc7ek5h.mirror.aliyuncs.com |g" /var/lib/boot2docker/profile  
-exit  
-docker-machine restart default 
