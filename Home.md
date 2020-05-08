@@ -10,6 +10,8 @@ Welcome to the EMart wiki!
  1. [git](https://git-scm.com/download/win)  
  1. [windows下安装docker详细步骤](https://blog.csdn.net/vitaair/article/details/80894890)  
 docker-machine  -s "D:\yuexu\docker" create --engine-registry-mirror=https://ssc7ek5h.mirror.aliyuncs.com -d virtualbox default
+ 1. [docker部署mysql](https://www.cnblogs.com/wwzyy/p/8351564.html)  
+
 
 
 * 课程    
