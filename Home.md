@@ -9,6 +9,8 @@ Welcome to the EMart wiki!
  1. [nodejs](http://nodejs.cn/download/)  
  1. [git](https://git-scm.com/download/win)  
  1. [windows下安装docker详细步骤](https://blog.csdn.net/vitaair/article/details/80894890)  
+docker-machine  -s "D:\yuexu\docker" create --engine-registry-mirror=https://ssc7ek5h.mirror.aliyuncs.com -d virtualbox default
+
 
 * 课程    
 [Spring Cloud微服务实战教程](https://www.bilibili.com/video/BV1Bb411U7b5?from=search&seid=6533642705056137891)    
