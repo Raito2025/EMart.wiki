@@ -25,3 +25,9 @@ https://angular.io/cli
  1.Angular Files
  1.Debugger for Chrome
 
+* create mysql docker container
+docker run --name mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=123456 -v /usr/local/docker/mysql/data:/var/lib/mysql -d mysql   
+docker exec -it mysql  /bin/bash
+
+* Start front end   
+ ng serve --proxy-config proxy.conf.json
