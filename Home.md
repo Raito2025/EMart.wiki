@@ -29,6 +29,10 @@ https://angular.io/cli
   * docker run --name mysql -p 3307:3306 -e MYSQL_ROOT_PASSWORD=123456 -v /usr/local/docker/mysql/data:/var/lib/mysql -d mysql   
   * docker exec -it mysql  /bin/bash
   * mysql -uroot -p123456
+  * use mysql
+  * select user,host,plugin,authentication_string from user;
+  * alter user 'root' @'localhost' identified with mysql_native_password by '123456';
+  * alter user 'root' @'%' identified with mysql_native_password by '123456';
 
 * Start front end   
  ng serve --proxy-config proxy.conf.json
