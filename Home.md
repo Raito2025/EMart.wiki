@@ -33,6 +33,8 @@ https://angular.io/cli
   * select user,host,plugin,authentication_string from user;
   * alter user 'root' @'localhost' identified with mysql_native_password by '123456';
   * alter user 'root' @'%' identified with mysql_native_password by '123456';
+  * create database emart;
+
 
 * Start front end   
  ng serve --proxy-config proxy.conf.json
