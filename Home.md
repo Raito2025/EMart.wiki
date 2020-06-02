@@ -7,11 +7,8 @@ Welcome to the EMart wiki!
  1. [Spring initializr](http://start.spring.io/)  
  1. Spring Boot 2.2.6
  1. [nodejs](http://nodejs.cn/download/)  
+ 1. [jmeter](http://jmeter.apache.org/download_jmeter.cgi)  
  1. [git](https://git-scm.com/download/win)  
- 1. [windows下安装docker详细步骤](https://blog.csdn.net/vitaair/article/details/80894890)  
-docker-machine  -s "D:\yuexu\docker" create --engine-registry-mirror=https://ssc7ek5h.mirror.aliyuncs.com -d virtualbox default
- 1. [docker部署mysql](https://www.cnblogs.com/wwzyy/p/8351564.html)  
- 1. [史上最简单的SpringCloud教程 | 第五篇: 服务网关(zuul)](https://www.jianshu.com/p/b34b05295235)  
 
 
 * 课程    
@@ -19,6 +16,10 @@ docker-machine  -s "D:\yuexu\docker" create --engine-registry-mirror=https://ssc
 [Spring Cloud微服务实战：外卖订餐系统](https://www.bilibili.com/video/BV1W4411V7fu?from=search&seid=6533642705056137891)
 https://angular.io/cli     
 [持续集成 Jenkins 视频教程全集](https://www.bilibili.com/video/BV1At4113724?from=search&seid=3879865031593152522)
+[windows下安装docker详细步骤](https://blog.csdn.net/vitaair/article/details/80894890)  
+docker-machine  -s "D:\yuexu\docker" create --engine-registry-mirror=https://ssc7ek5h.mirror.aliyuncs.com -d virtualbox default
+[docker部署mysql](https://www.cnblogs.com/wwzyy/p/8351564.html)  
+[史上最简单的SpringCloud教程 | 第五篇: 服务网关(zuul)](https://www.jianshu.com/p/b34b05295235)  
 
 * VScode相关插件
  1.Angular Snippets (Version 9)
