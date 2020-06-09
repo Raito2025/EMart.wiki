@@ -37,6 +37,8 @@ docker-machine  -s "D:\yuexu\docker" create --engine-registry-mirror=https://ssc
   * alter user 'root' @'%' identified with mysql_native_password by '123456';
   * create database emart;
 
+* jenkins
+  * docker run -u root --rm -d -p 8000:8080 -p 40000:50000 -v jenkins-data:/var/jenkins_home -v /var/run/docker.sock:/var/run/docker.sock jenkinsci/blueocean
 
 * Start front end   
  ng serve --proxy-config proxy.conf.json
